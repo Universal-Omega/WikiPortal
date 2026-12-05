@@ -30,8 +30,8 @@ sqlJs = "1.17.0"
 
 jvmTarget = "17"
 minSdk = "26"
-compileSdk = "37"
-targetSdk = "37"
+compileSdk = "37.1"
+targetSdk = "37.1"
 
 versionCode = "11"
 versionName = "1.0.9"
